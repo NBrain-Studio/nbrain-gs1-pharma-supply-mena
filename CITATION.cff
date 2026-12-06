@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this GS1 pharmaceutical & Nafeza customs compliance toolkit, please cite it as below."
+title: "NBrain MENA GS1 Pharmaceutical Track-and-Trace (SFDA RSD, Tatmeen, EDA) & Egypt Nafeza ACID Compliance Engine"
+version: 1.0.0
+date-released: 2026-12-06
+license: MIT
+url: "https://nbrain-studio.github.io/nbrain-gs1-pharma-supply-mena/"
+repository-code: "https://github.com/NBrain-Studio/nbrain-gs1-pharma-supply-mena"
+authors:
+  - family-names: "Badr Eldin"
+    given-names: "Nadeem Mohamed"
+    orcid: "https://orcid.org/0009-0005-5836-2631"
+    website: "https://nadeembadr.com"
+    affiliation: "NBrain (nbra.in)"

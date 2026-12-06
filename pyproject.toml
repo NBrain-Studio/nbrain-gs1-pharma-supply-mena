@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nbrain-gs1-pharma-supply-mena"
+version = "1.0.0"
+description = "Open-source GS1 DataMatrix Pharmaceutical Serialization (Saudi SFDA RSD, UAE MoHAP Tatmeen, Egypt EDA), EPCIS 2.0 JSON-LD, and Egypt Customs Nafeza 19-digit ACID / IATA OCI toolkit + MCP server."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "Eng. Nadeem Mohamed Badr Eldin", email = "nadeem@nbra.in"}]
+keywords = ["gs1", "datamatrix", "sfda", "rsd", "tatmeen", "epcis", "nafeza", "acid", "pharma", "mena", "mcp"]
+
+[project.urls]
+Homepage = "https://nbrain-studio.github.io/nbrain-gs1-pharma-supply-mena/"
+Author = "https://nadeembadr.com"
+Organization = "https://nbra.in"
+Repository = "https://github.com/NBrain-Studio/nbrain-gs1-pharma-supply-mena"
+
+[project.scripts]
+nbrain-gs1-mena-mcp = "nbrain_gs1_mena.mcp_server:main"

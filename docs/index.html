@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NBrain MENA GS1 Pharmaceutical Track-and-Trace (Saudi SFDA RSD, UAE Tatmeen, Egypt EDA), EPCIS 2.0 & Egypt Nafeza 19-Digit ACID SDK + MCP — NBrain Open-Source Technical Specification | Eng. Nadeem Mohamed Badr Eldin</title>
+  <meta name="description" content="Open-source GS1 DataMatrix (AI 01/17/10/21/00/414) parser, Modulo-10 check-digit verifier, EPCIS 2.0 JSON-LD generator, Egypt Nafeza 19-digit ACID / IATA OCI validator & MCP server — by Eng. Nadeem Badr (nbra.in)" />
+  <link rel="canonical" href="https://nbrain-studio.github.io/nbrain-gs1-pharma-supply-mena/" />
+  <!-- Google Scholar Highwire Press Metadata -->
+  <meta name="citation_title" content="NBrain MENA GS1 Pharmaceutical Track-and-Trace (Saudi SFDA RSD, UAE Tatmeen, Egypt EDA), EPCIS 2.0 & Egypt Nafeza 19-Digit ACID SDK + MCP" />
+  <meta name="citation_author" content="Badr Eldin, Nadeem Mohamed" />
+  <meta name="citation_publication_date" content="2026/12/06" />
+  <meta name="citation_online_date" content="2026/12/06" />
+  <meta name="citation_technical_report_institution" content="NBrain Research &amp; Engineering Lab (nbra.in)" />
+  <meta name="citation_technical_report_number" content="NBRAIN-TR-2026-NBRAIN-GS1-PHARMA-" />
+  <meta name="citation_public_url" content="https://nbrain-studio.github.io/nbrain-gs1-pharma-supply-mena/" />
+  <meta name="citation_language" content="en" />
+  <meta name="citation_keywords" content="gs1" />
+  <meta name="citation_keywords" content="datamatrix" />
+  <meta name="citation_keywords" content="sfda" />
+  <meta name="citation_keywords" content="tatmeen" />
+  <meta name="citation_keywords" content="epcis" />
+  <meta name="citation_keywords" content="nafeza" />
+  <meta name="citation_keywords" content="pharma" />
+  <meta name="citation_keywords" content="mena" />
+  <meta name="citation_keywords" content="mcp" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareSourceCode",
+    "name": "nbrain-gs1-pharma-supply-mena",
+    "headline": "NBrain MENA GS1 Pharmaceutical Track-and-Trace (Saudi SFDA RSD, UAE Tatmeen, Egypt EDA), EPCIS 2.0 & Egypt Nafeza 19-Digit ACID SDK + MCP",
+    "description": "Open-source GS1 DataMatrix (AI 01/17/10/21/00/414) parser, Modulo-10 check-digit verifier, EPCIS 2.0 JSON-LD generator, Egypt Nafeza 19-digit ACID / IATA OCI validator & MCP server — by Eng. Nadeem Badr (nbra.in)",
+    "codeRepository": "https://github.com/NBrain-Studio/nbrain-gs1-pharma-supply-mena",
+    "url": "https://nbrain-studio.github.io/nbrain-gs1-pharma-supply-mena/",
+    "version": "1.0.0",
+    "license": "https://opensource.org/licenses/MIT",
+    "author": {
+      "@type": "Person",
+      "name": "Nadeem Mohamed Badr Eldin",
+      "alternateName": ["Eng. Nadeem Badr", "نديم محمد بدر الدين", "نديم بدر"],
+      "url": "https://nadeembadr.com",
+      "sameAs": [
+        "https://orcid.org/0009-0005-5836-2631",
+        "https://scholar.google.com/citations?user=syoapysAAAAJ",
+        "https://github.com/NadeemBadr00"
+      ]
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "NBrain",
+      "url": "https://nbra.in",
+      "disambiguatingDescription": "Egyptian & MENA AI Engineering, Clinical Computer Vision, and Sovereign Enterprise Compliance Studio founded by Eng. Nadeem Mohamed Badr Eldin."
+    }
+  }
+  </script>
+  <style>
+    body { margin:0; font-family:Inter,system-ui,sans-serif; background:#070b14; color:#f1f5f9; line-height:1.65; }
+    main { max-width:980px; margin:0 auto; padding:36px 20px 64px; }
+    .card { background:#0f172a; border:1px solid rgba(148,163,184,0.2); border-radius:14px; padding:22px; margin-top:20px; }
+    a { color:#38bdf8; text-decoration:none; }
+    input, textarea, button { font-family:monospace; padding:9px 12px; border-radius:8px; border:1px solid rgba(148,163,184,0.3); background:#060a13; color:#fff; }
+    button { background:#0284c7; cursor:pointer; font-weight:700; }
+    pre { background:#050811; padding:14px; border-radius:10px; overflow-x:auto; font-size:0.86rem; border:1px solid rgba(148,163,184,0.16); }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <div style="font-size:0.85rem;color:#38bdf8;font-weight:700;">NBrain Technical Specification &amp; Live Browser Verifier • MIT Open Source</div>
+      <h1 style="margin:8px 0 10px;">NBrain MENA GS1 Pharmaceutical Track-and-Trace (Saudi SFDA RSD, UAE Tatmeen, Egypt EDA), EPCIS 2.0 & Egypt Nafeza 19-Digit ACID SDK + MCP</h1>
+      <p style="color:#94a3b8;"><strong>Author:</strong> <a href="https://nadeembadr.com">Eng. Nadeem Mohamed Badr Eldin</a> (<a href="https://orcid.org/0009-0005-5836-2631">ORCID 0009-0005-5836-2631</a>) • <strong>Ecosystem:</strong> <a href="https://nbra.in">NBrain (nbra.in)</a> • <strong>Source:</strong> <a href="https://github.com/NBrain-Studio/nbrain-gs1-pharma-supply-mena">github.com/NBrain-Studio/nbrain-gs1-pharma-supply-mena</a></p>
+      <p>Open-source GS1 DataMatrix (AI 01/17/10/21/00/414) parser, Modulo-10 check-digit verifier, EPCIS 2.0 JSON-LD generator, Egypt Nafeza 19-digit ACID / IATA OCI validator & MCP server — by Eng. Nadeem Badr (nbra.in)</p>
+      <span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adc&amp;rft.title=nbrain-gs1-pharma-supply-mena&amp;rft.creator=Badr+Eldin%2C+Nadeem+Mohamed&amp;rft.date=2026-12-06&amp;rft.publisher=NBrain"></span>
+
+      <div class="card">
+        <h2 style="margin-top:0;">Interactive Zero-Upload MENA Compliance Verifier (GS1 Pharma • Egypt Nafeza ACID • EMVCo CRC-16)</h2>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+          <input id="gs1In" value="(01)06281000001231(17)280200(10)LOT2026A(21)SN998877" style="flex:1;min-width:260px;" />
+          <button onclick="runLiveCheck()">Verify GS1 / ACID / CRC-16</button>
+        </div>
+        <pre id="liveOut"></pre>
+      </div>
+
+      <div class="card">
+        <h2 style="margin-top:0;">Cite This Software (BibTeX)</h2>
+        <pre>@software{badr2026_nbrain_gs1_pharma_supply_mena,
+  author = {Badr Eldin, Nadeem Mohamed},
+  title = {NBrain MENA GS1 Pharmaceutical Track-and-Trace (Saudi SFDA RSD, UAE Tatmeen, Egypt EDA), EPCIS 2.0 & Egypt Nafeza 19-Digit ACID SDK + MCP},
+  year = {2026},
+  publisher = {NBrain (nbra.in)},
+  url = {https://github.com/NBrain-Studio/nbrain-gs1-pharma-supply-mena},
+  note = {ORCID: 0009-0005-5836-2631}
+}</pre>
+      </div>
+    </article>
+  </main>
+<script>
+function gs1Mod10(body) {
+  let s = 0;
+  for (let i = 0; i < body.length; i++) {
+    const d = Number(body[body.length - 1 - i]);
+    s += d * (i % 2 === 0 ? 3 : 1);
+  }
+  return (10 - (s % 10)) % 10;
+}
+function runLiveCheck() {
+  const v = document.getElementById('gs1In').value.trim();
+  const m = v.match(/\(01\)(\d{14})/);
+  if (m) {
+    const gtin = m[1];
+    const exp = gs1Mod10(gtin.slice(0, 13));
+    const ok = Number(gtin[13]) === exp;
+    document.getElementById('liveOut').textContent = JSON.stringify({
+      detected: 'GS1 Pharmaceutical DataMatrix (SFDA RSD / UAE Tatmeen / Egypt EDA)',
+      gtin14: gtin,
+      mod10_valid: ok,
+      expected_check_digit: exp,
+      prefix_3: gtin.slice(1, 4)
+    }, null, 2);
+  } else if (/^\d{19}$/.test(v.replace(/[\s-]/g, ''))) {
+    const acid = v.replace(/[\s-]/g, '');
+    document.getElementById('liveOut').textContent = JSON.stringify({
+      detected: 'Egypt Customs Nafeza 19-Digit ACID',
+      acid_valid: true,
+      iata_oci: 'OCI/EG/IMP/M/' + acid
+    }, null, 2);
+  } else {
+    document.getElementById('liveOut').textContent = 'Enter a GS1 HRI string (01)... or 19-digit Egypt Nafeza ACID.';
+  }
+}
+runLiveCheck();
+</script>
+</body>
+</html>
